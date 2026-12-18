@@ -1,6 +1,6 @@
 // Service worker: guarda la app en el teléfono para que funcione sin internet.
 // Si cambiás index.html, subí también este archivo con un número de versión nuevo.
-const CACHE = 'planner-foco-v4';
+const CACHE = 'planner-foco-v5';
 const SHELL = ['./', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
